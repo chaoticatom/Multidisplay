@@ -2398,7 +2398,11 @@ body.hm #sidebar-header { background: transparent !important; border-bottom: 1px
     <button class="sub-head">Physics &amp; Simulation <span class="chev">▾</span></button>
     <div class="sub-body">
     <button class="effect-btn" data-effect="rubiks">◈ Rubik's Cube</button>
-    <button class="effect-btn" data-effect="aquarium">◈ Aquarium</button>
+    <button class="effect-btn has-panel" data-effect="aquarium">◈ Aquarium <span class="panel-arrow">▸</span></button>
+    <div class="effect-panel" id="panel-aquarium">
+      <div class="ov-row-label">Visitors</div>
+      <div class="opt-grid" style="grid-template-columns:repeat(3,1fr);"><button data-aqv="off">Off</button><button data-aqv="sometimes">Sometimes</button><button data-aqv="often">Often</button></div>
+    </div>
     <button class="effect-btn" data-effect="globe">◈ Globe</button>
     <button class="effect-btn" data-effect="eqtower">◈ Equaliser Tower</button>
     <button class="effect-btn" data-effect="lighthouse">◈ Lighthouse</button>
@@ -3947,6 +3951,6 @@ body.hm #sidebar-header { background: transparent !important; border-bottom: 1px
      for that station specifically. -->
 <audio id="radio-browser-audio" preload="none" crossorigin="anonymous"></audio>
 <script src="three.min.js"></script>
-<script src="app.js?v=0.7.29"></script>
+<script src="app.js?v=0.7.30"></script>
 </body>
 </html>

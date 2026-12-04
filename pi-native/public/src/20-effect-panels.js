@@ -451,6 +451,15 @@ function wireDatetimePanel() {
   }));
 }
 
+// Aquarium: how often a visitor (seahorse, turtle, shark, ...) passes through.
+function wireAquariumPanel() {
+  document.querySelectorAll('#panel-aquarium [data-aqv]').forEach((b) => b.addEventListener('click', () => setEffectOption('aquarium', 'visitors', b.dataset.aqv)));
+}
+function syncAquariumPanel() {
+  const v = (currentState.effectOptions?.aquarium || {}).visitors || 'sometimes';
+  document.querySelectorAll('#panel-aquarium [data-aqv]').forEach((b) => b.classList.toggle('active', b.dataset.aqv === v));
+}
+
 function syncDatetimePanel() {
   const panel = document.getElementById('panel-datetime');
   if (!panel) return;
